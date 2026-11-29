@@ -13,9 +13,13 @@ class GestorTareas:
         return tarea
 
     def completar(self, id_tarea):
+        tarea = self._buscar(id_tarea)
+        tarea["completada"] = True
+        return tarea
+
+    def _buscar(self, id_tarea):
         for tarea in self.tareas:
             if tarea["id"] == id_tarea:
-                tarea["completada"] = True
                 return tarea
         raise ValueError(f"No existe la tarea con id {id_tarea}")
 
