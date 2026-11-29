@@ -12,6 +12,13 @@ class GestorTareas:
         self._siguiente_id += 1
         return tarea
 
+    def completar(self, id_tarea):
+        for tarea in self.tareas:
+            if tarea["id"] == id_tarea:
+                tarea["completada"] = True
+                return tarea
+        raise ValueError(f"No existe la tarea con id {id_tarea}")
+
     @staticmethod
     def _validar_titulo(titulo):
         if not titulo.strip():

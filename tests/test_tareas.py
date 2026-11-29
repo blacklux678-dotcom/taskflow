@@ -22,3 +22,15 @@ def test_titulo_vacio_lanza_error(titulo):
     gestor = GestorTareas()
     with pytest.raises(ValueError):
         gestor.agregar(titulo)
+
+def test_completar_tarea():
+    gestor = GestorTareas()
+    tarea = gestor.agregar("Estudiar XP")
+    resultado = gestor.completar(tarea["id"])
+    assert resultado["completada"] is True
+
+
+def test_completar_tarea_inexistente_lanza_error():
+    gestor = GestorTareas()
+    with pytest.raises(ValueError):
+        gestor.completar(99)
