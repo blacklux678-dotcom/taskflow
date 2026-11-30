@@ -1,18 +1,18 @@
 # TaskFlow
 
-Gestor de tareas por consola para estudiantes, desarrollado con **Extreme Programming (XP)** y apoyo de Inteligencia Artificial.
+Gestor de tareas en memoria para estudiantes, desarrollado con **Extreme Programming (XP)** y apoyo de Inteligencia Artificial.
 
 ## Problema
 Los estudiantes olvidan sus tareas y fechas de entrega.
 
 ## Funcionalidades
 - Agregar tarea (con validación de título vacío)
-- Listar tareas
-- Marcar tarea como completada
-- Eliminar tarea
+- Marcar tarea como completada (con error si el id no existe)
+
+Próximamente: listar tareas y eliminar tarea.
 
 ## Tecnologías
-Python 3.12, pytest, Git/GitHub, GitHub Actions, VS Code, ChatGPT / GitHub Copilot.
+Python 3, pytest, Git/GitHub, GitHub Actions, VS Code, ChatGPT.
 
 ## Cómo ejecutar
 ```bash
@@ -29,8 +29,8 @@ pytest
 4. **Integración continua** con GitHub Actions.
 
 ## Integrantes
-- Nombre 1
-- Nombre 2
+- Agenis Tejada
+- Gerbi Brito
 
 ## Evidencias de IA
 Capturas en `docs/evidencias-ia/`.
